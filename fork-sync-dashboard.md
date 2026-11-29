@@ -2,9 +2,9 @@
 
 > Automatically generated. **This report does not itself sync code.** Each fork's own GitHub Actions workflow performs synchronization.
 
-**Last check:** 2026-11-28 18:15 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
+**Last check:** 2026-11-29 03:03 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
 
-**Public forks:** **68** &nbsp; · &nbsp; **Healthy:** **56** &nbsp; · &nbsp; **Needs attention:** **12** &nbsp; · &nbsp; **Pending/other:** **0**
+**Public forks:** **69** &nbsp; · &nbsp; **Healthy:** **56** &nbsp; · &nbsp; **Needs attention:** **13** &nbsp; · &nbsp; **Pending/other:** **0**
 
 **New-fork discovery:** automatic &nbsp; · &nbsp; **New-fork installation:** Read-only controller (ChatGPT daily task also attempts onboarding)
 
@@ -41,6 +41,7 @@
 | [SquaredMoe/mojs-web-design-animator](https://github.com/SquaredMoe/mojs-web-design-animator) | mojs/mojs | [✅ Healthy](https://github.com/SquaredMoe/mojs-web-design-animator/actions/runs/46155279269) | 2026-11-28 14:33 UTC |
 | [SquaredMoe/n8n_chatbot](https://github.com/SquaredMoe/n8n_chatbot) | n8n-io/n8n | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/n8n_chatbot/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/nautilus_trader](https://github.com/SquaredMoe/nautilus_trader) | nautechsystems/nautilus_trader | [🟠 Stale](https://github.com/SquaredMoe/nautilus_trader/actions/runs/45861642002) | 2026-11-26 16:45 UTC |
+| [SquaredMoe/nofx](https://github.com/SquaredMoe/nofx) | NoFxAiOS/nofx | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/nofx/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/obscura](https://github.com/SquaredMoe/obscura) | h4ckf0r0day/obscura | [✅ Healthy](https://github.com/SquaredMoe/obscura/actions/runs/46155078387) | 2026-11-28 14:31 UTC |
 | [SquaredMoe/OfficeCLI](https://github.com/SquaredMoe/OfficeCLI) | iOfficeAI/OfficeCLI | [✅ Healthy](https://github.com/SquaredMoe/OfficeCLI/actions/runs/46159971522) | 2026-11-28 15:27 UTC |
 | [SquaredMoe/ollama](https://github.com/SquaredMoe/ollama) | ollama/ollama | [✅ Healthy](https://github.com/SquaredMoe/ollama/actions/runs/46154865360) | 2026-11-28 14:28 UTC |
