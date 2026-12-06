@@ -2,9 +2,9 @@
 
 > Automatically generated. **This report does not itself sync code.** Each fork's own GitHub Actions workflow performs synchronization.
 
-**Last check:** 2026-12-05 18:47 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
+**Last check:** 2026-12-06 03:15 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
 
-**Public forks:** **70** &nbsp; · &nbsp; **Healthy:** **52** &nbsp; · &nbsp; **Needs attention:** **18** &nbsp; · &nbsp; **Pending/other:** **0**
+**Public forks:** **70** &nbsp; · &nbsp; **Healthy:** **51** &nbsp; · &nbsp; **Needs attention:** **19** &nbsp; · &nbsp; **Pending/other:** **0**
 
 **New-fork discovery:** automatic &nbsp; · &nbsp; **New-fork installation:** Read-only controller (ChatGPT daily task also attempts onboarding)
 
@@ -50,7 +50,7 @@
 | [SquaredMoe/Open-Generative-AI](https://github.com/SquaredMoe/Open-Generative-AI) | Anil-matcha/Open-Generative-AI | [✅ Healthy](https://github.com/SquaredMoe/Open-Generative-AI/actions/runs/47538258087) | 2026-12-05 15:47 UTC |
 | [SquaredMoe/open-higgsfield-imaging](https://github.com/SquaredMoe/open-higgsfield-imaging) | wide-trace/open-higgsfield | [✅ Healthy](https://github.com/SquaredMoe/open-higgsfield-imaging/actions/runs/47538443485) | 2026-12-05 15:49 UTC |
 | [SquaredMoe/OpenCreator-content-creator](https://github.com/SquaredMoe/OpenCreator-content-creator) | krillinai/OpenCreator | [✅ Healthy](https://github.com/SquaredMoe/OpenCreator-content-creator/actions/runs/47538915269) | 2026-12-05 15:54 UTC |
-| [SquaredMoe/OpenJarvis](https://github.com/SquaredMoe/OpenJarvis) | open-jarvis/OpenJarvis | [✅ Healthy](https://github.com/SquaredMoe/OpenJarvis/actions/runs/47280550325) | 2026-12-04 06:20 UTC |
+| [SquaredMoe/OpenJarvis](https://github.com/SquaredMoe/OpenJarvis) | open-jarvis/OpenJarvis | [🟠 Stale](https://github.com/SquaredMoe/OpenJarvis/actions/runs/47280550325) | 2026-12-04 06:20 UTC |
 | [SquaredMoe/OpenMontage](https://github.com/SquaredMoe/OpenMontage) | OpenMontageInc/OpenMontage | [✅ Healthy](https://github.com/SquaredMoe/OpenMontage/actions/runs/47538894884) | 2026-12-05 15:54 UTC |
 | [SquaredMoe/PicGo-image-creator](https://github.com/SquaredMoe/PicGo-image-creator) | Molunerfinn/PicGo | [✅ Healthy](https://github.com/SquaredMoe/PicGo-image-creator/actions/runs/47539121459) | 2026-12-05 15:56 UTC |
 | [SquaredMoe/postiz-app-social-media](https://github.com/SquaredMoe/postiz-app-social-media) | gitroomhq/postiz-app | [✅ Healthy](https://github.com/SquaredMoe/postiz-app-social-media/actions/runs/47541103159) | 2026-12-05 16:17 UTC |
