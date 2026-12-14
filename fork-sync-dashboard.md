@@ -2,7 +2,7 @@
 
 > Automatically generated. **This report does not itself sync code.** Each fork's own GitHub Actions workflow performs synchronization.
 
-**Last check:** 2026-12-13 02:01 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
+**Last check:** 2026-12-14 01:56 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
 
 **Public forks:** **83** &nbsp; · &nbsp; **Healthy:** **51** &nbsp; · &nbsp; **Needs attention:** **32** &nbsp; · &nbsp; **Pending/other:** **0**
 
@@ -12,89 +12,89 @@
 
 | Fork | Upstream | Sync status | Latest run |
 |---|---|---|---|
-| [SquaredMoe/agency-agents](https://github.com/SquaredMoe/agency-agents) | msitarzewski/agency-agents | [✅ Healthy](https://github.com/SquaredMoe/agency-agents/actions/runs/49018477607) | 2026-12-12 19:49 UTC |
-| [SquaredMoe/Agent-Reach](https://github.com/SquaredMoe/Agent-Reach) | Panniantong/Agent-Reach | [✅ Healthy](https://github.com/SquaredMoe/Agent-Reach/actions/runs/49016573281) | 2026-12-12 19:30 UTC |
+| [SquaredMoe/agency-agents](https://github.com/SquaredMoe/agency-agents) | msitarzewski/agency-agents | [✅ Healthy](https://github.com/SquaredMoe/agency-agents/actions/runs/49151970912) | 2026-12-13 19:15 UTC |
+| [SquaredMoe/Agent-Reach](https://github.com/SquaredMoe/Agent-Reach) | Panniantong/Agent-Reach | [✅ Healthy](https://github.com/SquaredMoe/Agent-Reach/actions/runs/49150223808) | 2026-12-13 18:59 UTC |
 | [SquaredMoe/ai-hedge-fund](https://github.com/SquaredMoe/ai-hedge-fund) | virattt/ai-hedge-fund | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/ai-hedge-fund/actions/workflows/sync-fork-upstream.yml) | — |
-| [SquaredMoe/arabic_jailbreak](https://github.com/SquaredMoe/arabic_jailbreak) | SecureDL/arabic_jailbreak | [✅ Healthy](https://github.com/SquaredMoe/arabic_jailbreak/actions/runs/49025649753) | 2026-12-12 21:00 UTC |
-| [SquaredMoe/Arabizi-Transliteration](https://github.com/SquaredMoe/Arabizi-Transliteration) | bashartalafha/Arabizi-Transliteration | [✅ Healthy](https://github.com/SquaredMoe/Arabizi-Transliteration/actions/runs/49025569289) | 2026-12-12 20:59 UTC |
+| [SquaredMoe/arabic_jailbreak](https://github.com/SquaredMoe/arabic_jailbreak) | SecureDL/arabic_jailbreak | [✅ Healthy](https://github.com/SquaredMoe/arabic_jailbreak/actions/runs/49158761948) | 2026-12-13 20:18 UTC |
+| [SquaredMoe/Arabizi-Transliteration](https://github.com/SquaredMoe/Arabizi-Transliteration) | bashartalafha/Arabizi-Transliteration | [✅ Healthy](https://github.com/SquaredMoe/Arabizi-Transliteration/actions/runs/49158622942) | 2026-12-13 20:17 UTC |
 | [SquaredMoe/AutoHedge](https://github.com/SquaredMoe/AutoHedge) | The-Swarm-Corporation/AutoHedge | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/AutoHedge/actions/workflows/sync-fork-upstream.yml) | — |
-| [SquaredMoe/awesome-mcp-servers](https://github.com/SquaredMoe/awesome-mcp-servers) | punkpeye/awesome-mcp-servers | [✅ Healthy](https://github.com/SquaredMoe/awesome-mcp-servers/actions/runs/49017749578) | 2026-12-12 19:42 UTC |
-| [SquaredMoe/awesome-selfhosted](https://github.com/SquaredMoe/awesome-selfhosted) | awesome-selfhosted/awesome-selfhosted | [✅ Healthy](https://github.com/SquaredMoe/awesome-selfhosted/actions/runs/49018727900) | 2026-12-12 19:51 UTC |
+| [SquaredMoe/awesome-mcp-servers](https://github.com/SquaredMoe/awesome-mcp-servers) | punkpeye/awesome-mcp-servers | [✅ Healthy](https://github.com/SquaredMoe/awesome-mcp-servers/actions/runs/49151258337) | 2026-12-13 19:08 UTC |
+| [SquaredMoe/awesome-selfhosted](https://github.com/SquaredMoe/awesome-selfhosted) | awesome-selfhosted/awesome-selfhosted | [✅ Healthy](https://github.com/SquaredMoe/awesome-selfhosted/actions/runs/49152193371) | 2026-12-13 19:17 UTC |
 | [SquaredMoe/backtrader](https://github.com/SquaredMoe/backtrader) | mementum/backtrader | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/backtrader/actions/workflows/sync-fork-upstream.yml) | — |
-| [SquaredMoe/browser-harness](https://github.com/SquaredMoe/browser-harness) | browser-use/browser-harness | [✅ Healthy](https://github.com/SquaredMoe/browser-harness/actions/runs/49025813328) | 2026-12-12 21:01 UTC |
-| [SquaredMoe/camofox-browser](https://github.com/SquaredMoe/camofox-browser) | jo-inc/camofox-browser | [✅ Healthy](https://github.com/SquaredMoe/camofox-browser/actions/runs/49018524894) | 2026-12-12 19:49 UTC |
-| [SquaredMoe/caveman-token-reduction](https://github.com/SquaredMoe/caveman-token-reduction) | JuliusBrussee/caveman | [✅ Healthy](https://github.com/SquaredMoe/caveman-token-reduction/actions/runs/49018874951) | 2026-12-12 19:53 UTC |
+| [SquaredMoe/browser-harness](https://github.com/SquaredMoe/browser-harness) | browser-use/browser-harness | [✅ Healthy](https://github.com/SquaredMoe/browser-harness/actions/runs/49158948993) | 2026-12-13 20:20 UTC |
+| [SquaredMoe/camofox-browser](https://github.com/SquaredMoe/camofox-browser) | jo-inc/camofox-browser | [✅ Healthy](https://github.com/SquaredMoe/camofox-browser/actions/runs/49152050119) | 2026-12-13 19:15 UTC |
+| [SquaredMoe/caveman-token-reduction](https://github.com/SquaredMoe/caveman-token-reduction) | JuliusBrussee/caveman | [✅ Healthy](https://github.com/SquaredMoe/caveman-token-reduction/actions/runs/49152361453) | 2026-12-13 19:18 UTC |
 | [SquaredMoe/claude-ads](https://github.com/SquaredMoe/claude-ads) | AgriciDaniel/claude-ads | [🟠 Stale](https://github.com/SquaredMoe/claude-ads/actions/runs/43425804034) | 2026-11-13 12:30 UTC |
-| [SquaredMoe/claude-eyes](https://github.com/SquaredMoe/claude-eyes) | moritzkremb/claude-eyes | [✅ Healthy](https://github.com/SquaredMoe/claude-eyes/actions/runs/49025609276) | 2026-12-12 21:00 UTC |
-| [SquaredMoe/claude-seo](https://github.com/SquaredMoe/claude-seo) | AgriciDaniel/claude-seo | [✅ Healthy](https://github.com/SquaredMoe/claude-seo/actions/runs/49019521817) | 2026-12-12 20:00 UTC |
+| [SquaredMoe/claude-eyes](https://github.com/SquaredMoe/claude-eyes) | moritzkremb/claude-eyes | [✅ Healthy](https://github.com/SquaredMoe/claude-eyes/actions/runs/49158523593) | 2026-12-13 20:16 UTC |
+| [SquaredMoe/claude-seo](https://github.com/SquaredMoe/claude-seo) | AgriciDaniel/claude-seo | [✅ Healthy](https://github.com/SquaredMoe/claude-seo/actions/runs/49153278855) | 2026-12-13 19:27 UTC |
 | [SquaredMoe/claude-trading-skills](https://github.com/SquaredMoe/claude-trading-skills) | tradermonty/claude-trading-skills | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/claude-trading-skills/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/CloddsBot](https://github.com/SquaredMoe/CloddsBot) | alsk1992/CloddsBot | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/CloddsBot/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/Complete-Python-3-Bootcamp](https://github.com/SquaredMoe/Complete-Python-3-Bootcamp) | Pierian-Data/Complete-Python-3-Bootcamp | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/Complete-Python-3-Bootcamp/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/daily_stock_analysis](https://github.com/SquaredMoe/daily_stock_analysis) | ZhuLinsen/daily_stock_analysis | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/daily_stock_analysis/actions/workflows/sync-fork-upstream.yml) | — |
-| [SquaredMoe/day-trader-skill](https://github.com/SquaredMoe/day-trader-skill) | Jakeschincariol/day-trader-skill | [✅ Healthy](https://github.com/SquaredMoe/day-trader-skill/actions/runs/49020183651) | 2026-12-12 20:06 UTC |
-| [SquaredMoe/design-resources-for-developers](https://github.com/SquaredMoe/design-resources-for-developers) | bradtraversy/design-resources-for-developers | [✅ Healthy](https://github.com/SquaredMoe/design-resources-for-developers/actions/runs/49020929520) | 2026-12-12 20:13 UTC |
-| [SquaredMoe/ECC-skills](https://github.com/SquaredMoe/ECC-skills) | affaan-m/ECC | [✅ Healthy](https://github.com/SquaredMoe/ECC-skills/actions/runs/49022476382) | 2026-12-12 20:28 UTC |
-| [SquaredMoe/exercises-dataset](https://github.com/SquaredMoe/exercises-dataset) | hasaneyldrm/exercises-dataset | [✅ Healthy](https://github.com/SquaredMoe/exercises-dataset/actions/runs/49049143293) | 2026-12-13 01:04 UTC |
+| [SquaredMoe/day-trader-skill](https://github.com/SquaredMoe/day-trader-skill) | Jakeschincariol/day-trader-skill | [✅ Healthy](https://github.com/SquaredMoe/day-trader-skill/actions/runs/49153589325) | 2026-12-13 19:30 UTC |
+| [SquaredMoe/design-resources-for-developers](https://github.com/SquaredMoe/design-resources-for-developers) | bradtraversy/design-resources-for-developers | [✅ Healthy](https://github.com/SquaredMoe/design-resources-for-developers/actions/runs/49154052221) | 2026-12-13 19:34 UTC |
+| [SquaredMoe/ECC-skills](https://github.com/SquaredMoe/ECC-skills) | affaan-m/ECC | [✅ Healthy](https://github.com/SquaredMoe/ECC-skills/actions/runs/49155281030) | 2026-12-13 19:46 UTC |
+| [SquaredMoe/exercises-dataset](https://github.com/SquaredMoe/exercises-dataset) | hasaneyldrm/exercises-dataset | [✅ Healthy](https://github.com/SquaredMoe/exercises-dataset/actions/runs/49187073366) | 2026-12-14 00:45 UTC |
 | [SquaredMoe/fastapi](https://github.com/SquaredMoe/fastapi) | fastapi/fastapi | [🟠 Stale](https://github.com/SquaredMoe/fastapi/actions/runs/46472380928) | 2026-11-30 17:21 UTC |
-| [SquaredMoe/fb_reel_dl](https://github.com/SquaredMoe/fb_reel_dl) | nanofatdog/fb_reel_dl | [✅ Healthy](https://github.com/SquaredMoe/fb_reel_dl/actions/runs/49023785678) | 2026-12-12 20:41 UTC |
-| [SquaredMoe/FFmpeg](https://github.com/SquaredMoe/FFmpeg) | FFmpeg/FFmpeg | [✅ Healthy](https://github.com/SquaredMoe/FFmpeg/actions/runs/49023645379) | 2026-12-12 20:40 UTC |
-| [SquaredMoe/FinceptTerminal](https://github.com/SquaredMoe/FinceptTerminal) | Fincept-Corporation/FinceptTerminal | [✅ Healthy](https://github.com/SquaredMoe/FinceptTerminal/actions/runs/49024088006) | 2026-12-12 20:44 UTC |
-| [SquaredMoe/gpt-researcher](https://github.com/SquaredMoe/gpt-researcher) | assafelovic/gpt-researcher | [✅ Healthy](https://github.com/SquaredMoe/gpt-researcher/actions/runs/49024860194) | 2026-12-12 20:52 UTC |
+| [SquaredMoe/fb_reel_dl](https://github.com/SquaredMoe/fb_reel_dl) | nanofatdog/fb_reel_dl | [✅ Healthy](https://github.com/SquaredMoe/fb_reel_dl/actions/runs/49156053138) | 2026-12-13 19:53 UTC |
+| [SquaredMoe/FFmpeg](https://github.com/SquaredMoe/FFmpeg) | FFmpeg/FFmpeg | [✅ Healthy](https://github.com/SquaredMoe/FFmpeg/actions/runs/49155927785) | 2026-12-13 19:52 UTC |
+| [SquaredMoe/FinceptTerminal](https://github.com/SquaredMoe/FinceptTerminal) | Fincept-Corporation/FinceptTerminal | [✅ Healthy](https://github.com/SquaredMoe/FinceptTerminal/actions/runs/49156404670) | 2026-12-13 19:56 UTC |
+| [SquaredMoe/gpt-researcher](https://github.com/SquaredMoe/gpt-researcher) | assafelovic/gpt-researcher | [✅ Healthy](https://github.com/SquaredMoe/gpt-researcher/actions/runs/49157123115) | 2026-12-13 20:03 UTC |
 | [SquaredMoe/hyperframes](https://github.com/SquaredMoe/hyperframes) | heygen-com/hyperframes | [🔴 Failure](https://github.com/SquaredMoe/hyperframes/actions/runs/43432450777) | 2026-11-13 13:17 UTC |
-| [SquaredMoe/img2threejs](https://github.com/SquaredMoe/img2threejs) | img2threejs/img2threejs | [🔴 Failure](https://github.com/SquaredMoe/img2threejs/actions/runs/49046484086) | 2026-12-13 00:35 UTC |
+| [SquaredMoe/img2threejs](https://github.com/SquaredMoe/img2threejs) | img2threejs/img2threejs | [🔴 Failure](https://github.com/SquaredMoe/img2threejs/actions/runs/49183315872) | 2026-12-14 00:11 UTC |
 | [SquaredMoe/impeccable](https://github.com/SquaredMoe/impeccable) | pbakaus/impeccable | [🟠 Stale](https://github.com/SquaredMoe/impeccable/actions/runs/43432989963) | 2026-11-13 13:21 UTC |
 | [SquaredMoe/Lean](https://github.com/SquaredMoe/Lean) | QuantConnect/Lean | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/Lean/actions/workflows/sync-fork-upstream.yml) | — |
-| [SquaredMoe/Lebanese-Villages-List](https://github.com/SquaredMoe/Lebanese-Villages-List) | EbrahimKaram/Lebanese-Villages-List | [✅ Healthy](https://github.com/SquaredMoe/Lebanese-Villages-List/actions/runs/49025829875) | 2026-12-12 21:01 UTC |
-| [SquaredMoe/mcp](https://github.com/SquaredMoe/mcp) | BrowserMCP/mcp | [✅ Healthy](https://github.com/SquaredMoe/mcp/actions/runs/49025652634) | 2026-12-12 21:00 UTC |
-| [SquaredMoe/mojs-web-design-animator](https://github.com/SquaredMoe/mojs-web-design-animator) | mojs/mojs | [✅ Healthy](https://github.com/SquaredMoe/mojs-web-design-animator/actions/runs/49026063239) | 2026-12-12 21:04 UTC |
+| [SquaredMoe/Lebanese-Villages-List](https://github.com/SquaredMoe/Lebanese-Villages-List) | EbrahimKaram/Lebanese-Villages-List | [✅ Healthy](https://github.com/SquaredMoe/Lebanese-Villages-List/actions/runs/49158973315) | 2026-12-13 20:20 UTC |
+| [SquaredMoe/mcp](https://github.com/SquaredMoe/mcp) | BrowserMCP/mcp | [✅ Healthy](https://github.com/SquaredMoe/mcp/actions/runs/49158764316) | 2026-12-13 20:18 UTC |
+| [SquaredMoe/mojs-web-design-animator](https://github.com/SquaredMoe/mojs-web-design-animator) | mojs/mojs | [✅ Healthy](https://github.com/SquaredMoe/mojs-web-design-animator/actions/runs/49159371520) | 2026-12-13 20:24 UTC |
 | [SquaredMoe/n8n_chatbot](https://github.com/SquaredMoe/n8n_chatbot) | n8n-io/n8n | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/n8n_chatbot/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/nautilus_trader](https://github.com/SquaredMoe/nautilus_trader) | nautechsystems/nautilus_trader | [🟠 Stale](https://github.com/SquaredMoe/nautilus_trader/actions/runs/45861642002) | 2026-11-26 16:45 UTC |
 | [SquaredMoe/nofx](https://github.com/SquaredMoe/nofx) | NoFxAiOS/nofx | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/nofx/actions/workflows/sync-fork-upstream.yml) | — |
-| [SquaredMoe/obscura](https://github.com/SquaredMoe/obscura) | h4ckf0r0day/obscura | [✅ Healthy](https://github.com/SquaredMoe/obscura/actions/runs/49025871392) | 2026-12-12 21:02 UTC |
-| [SquaredMoe/OfficeCLI](https://github.com/SquaredMoe/OfficeCLI) | iOfficeAI/OfficeCLI | [✅ Healthy](https://github.com/SquaredMoe/OfficeCLI/actions/runs/49032057240) | 2026-12-12 22:04 UTC |
-| [SquaredMoe/ollama](https://github.com/SquaredMoe/ollama) | ollama/ollama | [✅ Healthy](https://github.com/SquaredMoe/ollama/actions/runs/49025589642) | 2026-12-12 20:59 UTC |
-| [SquaredMoe/OmniRoute](https://github.com/SquaredMoe/OmniRoute) | cheaper-inference/OmniRoute | [✅ Healthy](https://github.com/SquaredMoe/OmniRoute/actions/runs/49032918669) | 2026-12-12 22:12 UTC |
-| [SquaredMoe/Open-Generative-AI](https://github.com/SquaredMoe/Open-Generative-AI) | Anil-matcha/Open-Generative-AI | [✅ Healthy](https://github.com/SquaredMoe/Open-Generative-AI/actions/runs/49034625637) | 2026-12-12 22:29 UTC |
-| [SquaredMoe/open-higgsfield-imaging](https://github.com/SquaredMoe/open-higgsfield-imaging) | wide-trace/open-higgsfield | [✅ Healthy](https://github.com/SquaredMoe/open-higgsfield-imaging/actions/runs/49034763822) | 2026-12-12 22:31 UTC |
+| [SquaredMoe/obscura](https://github.com/SquaredMoe/obscura) | h4ckf0r0day/obscura | [✅ Healthy](https://github.com/SquaredMoe/obscura/actions/runs/49159102667) | 2026-12-13 20:21 UTC |
+| [SquaredMoe/OfficeCLI](https://github.com/SquaredMoe/OfficeCLI) | iOfficeAI/OfficeCLI | [✅ Healthy](https://github.com/SquaredMoe/OfficeCLI/actions/runs/49166082043) | 2026-12-13 21:27 UTC |
+| [SquaredMoe/ollama](https://github.com/SquaredMoe/ollama) | ollama/ollama | [✅ Healthy](https://github.com/SquaredMoe/ollama/actions/runs/49158688662) | 2026-12-13 20:18 UTC |
+| [SquaredMoe/OmniRoute](https://github.com/SquaredMoe/OmniRoute) | cheaper-inference/OmniRoute | [✅ Healthy](https://github.com/SquaredMoe/OmniRoute/actions/runs/49167386178) | 2026-12-13 21:39 UTC |
+| [SquaredMoe/Open-Generative-AI](https://github.com/SquaredMoe/Open-Generative-AI) | Anil-matcha/Open-Generative-AI | [✅ Healthy](https://github.com/SquaredMoe/Open-Generative-AI/actions/runs/49169362291) | 2026-12-13 21:58 UTC |
+| [SquaredMoe/open-higgsfield-imaging](https://github.com/SquaredMoe/open-higgsfield-imaging) | wide-trace/open-higgsfield | [✅ Healthy](https://github.com/SquaredMoe/open-higgsfield-imaging/actions/runs/49169502295) | 2026-12-13 21:59 UTC |
 | [SquaredMoe/OpenBB](https://github.com/SquaredMoe/OpenBB) | openbq-org/OpenBB | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/OpenBB/actions/workflows/sync-fork-upstream.yml) | — |
-| [SquaredMoe/OpenCreator-content-creator](https://github.com/SquaredMoe/OpenCreator-content-creator) | krillinai/OpenCreator | [✅ Healthy](https://github.com/SquaredMoe/OpenCreator-content-creator/actions/runs/49035784100) | 2026-12-12 22:41 UTC |
+| [SquaredMoe/OpenCreator-content-creator](https://github.com/SquaredMoe/OpenCreator-content-creator) | krillinai/OpenCreator | [✅ Healthy](https://github.com/SquaredMoe/OpenCreator-content-creator/actions/runs/49170826943) | 2026-12-13 22:11 UTC |
 | [SquaredMoe/OpenJarvis](https://github.com/SquaredMoe/OpenJarvis) | open-jarvis/OpenJarvis | [🟠 Stale](https://github.com/SquaredMoe/OpenJarvis/actions/runs/47280550325) | 2026-12-04 06:20 UTC |
-| [SquaredMoe/OpenMontage](https://github.com/SquaredMoe/OpenMontage) | OpenMontageInc/OpenMontage | [✅ Healthy](https://github.com/SquaredMoe/OpenMontage/actions/runs/49035707446) | 2026-12-12 22:40 UTC |
-| [SquaredMoe/PicGo-image-creator](https://github.com/SquaredMoe/PicGo-image-creator) | Molunerfinn/PicGo | [✅ Healthy](https://github.com/SquaredMoe/PicGo-image-creator/actions/runs/49036096545) | 2026-12-12 22:44 UTC |
-| [SquaredMoe/postiz-app-social-media](https://github.com/SquaredMoe/postiz-app-social-media) | gitroomhq/postiz-app | [✅ Healthy](https://github.com/SquaredMoe/postiz-app-social-media/actions/runs/49037600921) | 2026-12-12 23:00 UTC |
-| [SquaredMoe/PowerToys](https://github.com/SquaredMoe/PowerToys) | microsoft/PowerToys | [🔴 Failure](https://github.com/SquaredMoe/PowerToys/actions/runs/49037727179) | 2026-12-12 23:01 UTC |
+| [SquaredMoe/OpenMontage](https://github.com/SquaredMoe/OpenMontage) | OpenMontageInc/OpenMontage | [✅ Healthy](https://github.com/SquaredMoe/OpenMontage/actions/runs/49170693806) | 2026-12-13 22:10 UTC |
+| [SquaredMoe/PicGo-image-creator](https://github.com/SquaredMoe/PicGo-image-creator) | Molunerfinn/PicGo | [✅ Healthy](https://github.com/SquaredMoe/PicGo-image-creator/actions/runs/49171633305) | 2026-12-13 22:19 UTC |
+| [SquaredMoe/postiz-app-social-media](https://github.com/SquaredMoe/postiz-app-social-media) | gitroomhq/postiz-app | [✅ Healthy](https://github.com/SquaredMoe/postiz-app-social-media/actions/runs/49174356499) | 2026-12-13 22:44 UTC |
+| [SquaredMoe/PowerToys](https://github.com/SquaredMoe/PowerToys) | microsoft/PowerToys | [🔴 Failure](https://github.com/SquaredMoe/PowerToys/actions/runs/49174577658) | 2026-12-13 22:47 UTC |
 | [SquaredMoe/qlib](https://github.com/SquaredMoe/qlib) | microsoft/qlib | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/qlib/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/quantstats](https://github.com/SquaredMoe/quantstats) | ranaroussi/quantstats | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/quantstats/actions/workflows/sync-fork-upstream.yml) | — |
-| [SquaredMoe/Qwen3-VL](https://github.com/SquaredMoe/Qwen3-VL) | QwenLM/Qwen3-VL | [✅ Healthy](https://github.com/SquaredMoe/Qwen3-VL/actions/runs/49025818641) | 2026-12-12 21:01 UTC |
+| [SquaredMoe/Qwen3-VL](https://github.com/SquaredMoe/Qwen3-VL) | QwenLM/Qwen3-VL | [✅ Healthy](https://github.com/SquaredMoe/Qwen3-VL/actions/runs/49158955585) | 2026-12-13 20:20 UTC |
 | [SquaredMoe/rea](https://github.com/SquaredMoe/rea) | morluto/rea | [🟠 Stale](https://github.com/SquaredMoe/rea/actions/runs/43452798695) | 2026-11-13 15:27 UTC |
-| [SquaredMoe/remotion](https://github.com/SquaredMoe/remotion) | remotion-dev/remotion | [✅ Healthy](https://github.com/SquaredMoe/remotion/actions/runs/49025814805) | 2026-12-12 21:01 UTC |
-| [SquaredMoe/replica-skill](https://github.com/SquaredMoe/replica-skill) | Jakeschincariol/replica-skill | [✅ Healthy](https://github.com/SquaredMoe/replica-skill/actions/runs/49050586418) | 2026-12-13 01:20 UTC |
+| [SquaredMoe/remotion](https://github.com/SquaredMoe/remotion) | remotion-dev/remotion | [✅ Healthy](https://github.com/SquaredMoe/remotion/actions/runs/49158962601) | 2026-12-13 20:20 UTC |
+| [SquaredMoe/replica-skill](https://github.com/SquaredMoe/replica-skill) | Jakeschincariol/replica-skill | [✅ Healthy](https://github.com/SquaredMoe/replica-skill/actions/runs/49189914006) | 2026-12-14 01:10 UTC |
 | [SquaredMoe/Riskfolio-Lib](https://github.com/SquaredMoe/Riskfolio-Lib) | dcajasn/Riskfolio-Lib | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/Riskfolio-Lib/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/RSSHub](https://github.com/SquaredMoe/RSSHub) | DIYgod/RSSHub | [🟠 Stale](https://github.com/SquaredMoe/RSSHub/actions/runs/43726496071) | 2026-11-15 14:50 UTC |
 | [SquaredMoe/ruflo](https://github.com/SquaredMoe/ruflo) | ruvnet/ruflo | [🟠 Stale](https://github.com/SquaredMoe/ruflo/actions/runs/44546225016) | 2026-11-19 14:40 UTC |
-| [SquaredMoe/setup-ipsec-vpn](https://github.com/SquaredMoe/setup-ipsec-vpn) | hwdsl2/setup-ipsec-vpn | [✅ Healthy](https://github.com/SquaredMoe/setup-ipsec-vpn/actions/runs/49038889542) | 2026-12-12 23:13 UTC |
-| [SquaredMoe/sherlock](https://github.com/SquaredMoe/sherlock) | sherlock-project/sherlock | [✅ Healthy](https://github.com/SquaredMoe/sherlock/actions/runs/49039169672) | 2026-12-12 23:16 UTC |
-| [SquaredMoe/skills-for-fabric](https://github.com/SquaredMoe/skills-for-fabric) | microsoft/skills-for-fabric | [✅ Healthy](https://github.com/SquaredMoe/skills-for-fabric/actions/runs/49039441671) | 2026-12-12 23:19 UTC |
-| [SquaredMoe/social-media-research-skills](https://github.com/SquaredMoe/social-media-research-skills) | ScrapeCreators/social-media-research-skills | [✅ Healthy](https://github.com/SquaredMoe/social-media-research-skills/actions/runs/49039692204) | 2026-12-12 23:21 UTC |
+| [SquaredMoe/setup-ipsec-vpn](https://github.com/SquaredMoe/setup-ipsec-vpn) | hwdsl2/setup-ipsec-vpn | [✅ Healthy](https://github.com/SquaredMoe/setup-ipsec-vpn/actions/runs/49175641542) | 2026-12-13 22:57 UTC |
+| [SquaredMoe/sherlock](https://github.com/SquaredMoe/sherlock) | sherlock-project/sherlock | [✅ Healthy](https://github.com/SquaredMoe/sherlock/actions/runs/49175834873) | 2026-12-13 22:59 UTC |
+| [SquaredMoe/skills-for-fabric](https://github.com/SquaredMoe/skills-for-fabric) | microsoft/skills-for-fabric | [✅ Healthy](https://github.com/SquaredMoe/skills-for-fabric/actions/runs/49176159037) | 2026-12-13 23:02 UTC |
+| [SquaredMoe/social-media-research-skills](https://github.com/SquaredMoe/social-media-research-skills) | ScrapeCreators/social-media-research-skills | [✅ Healthy](https://github.com/SquaredMoe/social-media-research-skills/actions/runs/49176753459) | 2026-12-13 23:07 UTC |
 | [SquaredMoe/spec-kit](https://github.com/SquaredMoe/spec-kit) | github/spec-kit | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/spec-kit/actions/workflows/sync-fork-upstream.yml) | — |
-| [SquaredMoe/speechbrain](https://github.com/SquaredMoe/speechbrain) | speechbrain/speechbrain | [✅ Healthy](https://github.com/SquaredMoe/speechbrain/actions/runs/49025840807) | 2026-12-12 21:02 UTC |
-| [SquaredMoe/stitch-skills](https://github.com/SquaredMoe/stitch-skills) | google-labs-code/stitch-skills | [✅ Healthy](https://github.com/SquaredMoe/stitch-skills/actions/runs/49039667060) | 2026-12-12 23:21 UTC |
-| [SquaredMoe/strix-security](https://github.com/SquaredMoe/strix-security) | usestrix/strix | [✅ Healthy](https://github.com/SquaredMoe/strix-security/actions/runs/49042454575) | 2026-12-12 23:51 UTC |
-| [SquaredMoe/system-prompts-and-models-of-ai-tools](https://github.com/SquaredMoe/system-prompts-and-models-of-ai-tools) | x1xhlol/system-prompts-and-models-of-ai-tools | [✅ Healthy](https://github.com/SquaredMoe/system-prompts-and-models-of-ai-tools/actions/runs/49043110436) | 2026-12-12 23:59 UTC |
-| [SquaredMoe/Telegram-Media-Downloader](https://github.com/SquaredMoe/Telegram-Media-Downloader) | Neet-Nestor/Telegram-Media-Downloader | [✅ Healthy](https://github.com/SquaredMoe/Telegram-Media-Downloader/actions/runs/49025796583) | 2026-12-12 21:01 UTC |
-| [SquaredMoe/trader-skill](https://github.com/SquaredMoe/trader-skill) | Jakeschincariol/trader-skill | [✅ Healthy](https://github.com/SquaredMoe/trader-skill/actions/runs/49044250194) | 2026-12-13 00:11 UTC |
-| [SquaredMoe/TradingAgents](https://github.com/SquaredMoe/TradingAgents) | TauricResearch/TradingAgents | [🔴 Failure](https://github.com/SquaredMoe/TradingAgents/actions/runs/49044001756) | 2026-12-13 00:08 UTC |
-| [SquaredMoe/ui-ux-pro-max-skill](https://github.com/SquaredMoe/ui-ux-pro-max-skill) | nextlevelbuilder/ui-ux-pro-max-skill | [✅ Healthy](https://github.com/SquaredMoe/ui-ux-pro-max-skill/actions/runs/49044904169) | 2026-12-13 00:18 UTC |
-| [SquaredMoe/uikit-frontend](https://github.com/SquaredMoe/uikit-frontend) | uikit/uikit | [✅ Healthy](https://github.com/SquaredMoe/uikit-frontend/actions/runs/49045651351) | 2026-12-13 00:26 UTC |
-| [SquaredMoe/unslop](https://github.com/SquaredMoe/unslop) | heydamir/unslop | [✅ Healthy](https://github.com/SquaredMoe/unslop/actions/runs/49025953507) | 2026-12-12 21:03 UTC |
+| [SquaredMoe/speechbrain](https://github.com/SquaredMoe/speechbrain) | speechbrain/speechbrain | [✅ Healthy](https://github.com/SquaredMoe/speechbrain/actions/runs/49158979074) | 2026-12-13 20:20 UTC |
+| [SquaredMoe/stitch-skills](https://github.com/SquaredMoe/stitch-skills) | google-labs-code/stitch-skills | [✅ Healthy](https://github.com/SquaredMoe/stitch-skills/actions/runs/49176622623) | 2026-12-13 23:06 UTC |
+| [SquaredMoe/strix-security](https://github.com/SquaredMoe/strix-security) | usestrix/strix | [✅ Healthy](https://github.com/SquaredMoe/strix-security/actions/runs/49179755775) | 2026-12-13 23:36 UTC |
+| [SquaredMoe/system-prompts-and-models-of-ai-tools](https://github.com/SquaredMoe/system-prompts-and-models-of-ai-tools) | x1xhlol/system-prompts-and-models-of-ai-tools | [✅ Healthy](https://github.com/SquaredMoe/system-prompts-and-models-of-ai-tools/actions/runs/49180488579) | 2026-12-13 23:43 UTC |
+| [SquaredMoe/Telegram-Media-Downloader](https://github.com/SquaredMoe/Telegram-Media-Downloader) | Neet-Nestor/Telegram-Media-Downloader | [✅ Healthy](https://github.com/SquaredMoe/Telegram-Media-Downloader/actions/runs/49158940128) | 2026-12-13 20:20 UTC |
+| [SquaredMoe/trader-skill](https://github.com/SquaredMoe/trader-skill) | Jakeschincariol/trader-skill | [✅ Healthy](https://github.com/SquaredMoe/trader-skill/actions/runs/49181151417) | 2026-12-13 23:50 UTC |
+| [SquaredMoe/TradingAgents](https://github.com/SquaredMoe/TradingAgents) | TauricResearch/TradingAgents | [🔴 Failure](https://github.com/SquaredMoe/TradingAgents/actions/runs/49180902044) | 2026-12-13 23:47 UTC |
+| [SquaredMoe/ui-ux-pro-max-skill](https://github.com/SquaredMoe/ui-ux-pro-max-skill) | nextlevelbuilder/ui-ux-pro-max-skill | [✅ Healthy](https://github.com/SquaredMoe/ui-ux-pro-max-skill/actions/runs/49181662717) | 2026-12-13 23:55 UTC |
+| [SquaredMoe/uikit-frontend](https://github.com/SquaredMoe/uikit-frontend) | uikit/uikit | [✅ Healthy](https://github.com/SquaredMoe/uikit-frontend/actions/runs/49182155012) | 2026-12-14 00:00 UTC |
+| [SquaredMoe/unslop](https://github.com/SquaredMoe/unslop) | heydamir/unslop | [✅ Healthy](https://github.com/SquaredMoe/unslop/actions/runs/49159158231) | 2026-12-13 20:22 UTC |
 | [SquaredMoe/vectorbt](https://github.com/SquaredMoe/vectorbt) | polakowo/vectorbt | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/vectorbt/actions/workflows/sync-fork-upstream.yml) | — |
-| [SquaredMoe/Vibe-Trading](https://github.com/SquaredMoe/Vibe-Trading) | HKUDS/Vibe-Trading | [🔴 Failure](https://github.com/SquaredMoe/Vibe-Trading/actions/runs/49045534715) | 2026-12-13 00:25 UTC |
+| [SquaredMoe/Vibe-Trading](https://github.com/SquaredMoe/Vibe-Trading) | HKUDS/Vibe-Trading | [🔴 Failure](https://github.com/SquaredMoe/Vibe-Trading/actions/runs/49182086744) | 2026-12-14 00:00 UTC |
 | [SquaredMoe/VoiceStudio](https://github.com/SquaredMoe/VoiceStudio) | debpalash/VoiceStudio | [🟠 Stale](https://github.com/SquaredMoe/VoiceStudio/actions/runs/43465346825) | 2026-11-13 16:42 UTC |
-| [SquaredMoe/wger](https://github.com/SquaredMoe/wger) | wger-project/wger | [✅ Healthy](https://github.com/SquaredMoe/wger/actions/runs/49051580669) | 2026-12-13 01:31 UTC |
-| [SquaredMoe/whisper](https://github.com/SquaredMoe/whisper) | openai/whisper | [✅ Healthy](https://github.com/SquaredMoe/whisper/actions/runs/49025806812) | 2026-12-12 21:01 UTC |
+| [SquaredMoe/wger](https://github.com/SquaredMoe/wger) | wger-project/wger | [✅ Healthy](https://github.com/SquaredMoe/wger/actions/runs/49190892659) | 2026-12-14 01:19 UTC |
+| [SquaredMoe/whisper](https://github.com/SquaredMoe/whisper) | openai/whisper | [✅ Healthy](https://github.com/SquaredMoe/whisper/actions/runs/49158939554) | 2026-12-13 20:20 UTC |
 | [SquaredMoe/whisper.cpp](https://github.com/SquaredMoe/whisper.cpp) | ggml-org/whisper.cpp | [🟠 Stale](https://github.com/SquaredMoe/whisper.cpp/actions/runs/46472419164) | 2026-11-30 17:21 UTC |
-| [SquaredMoe/workout-cool](https://github.com/SquaredMoe/workout-cool) | Snouzy/workout-cool | [✅ Healthy](https://github.com/SquaredMoe/workout-cool/actions/runs/49051895897) | 2026-12-13 01:35 UTC |
-| [SquaredMoe/yt-dlp](https://github.com/SquaredMoe/yt-dlp) | yt-dlp/yt-dlp | [🔴 Failure](https://github.com/SquaredMoe/yt-dlp/actions/runs/49046544786) | 2026-12-13 00:36 UTC |
+| [SquaredMoe/workout-cool](https://github.com/SquaredMoe/workout-cool) | Snouzy/workout-cool | [✅ Healthy](https://github.com/SquaredMoe/workout-cool/actions/runs/49191176351) | 2026-12-14 01:21 UTC |
+| [SquaredMoe/yt-dlp](https://github.com/SquaredMoe/yt-dlp) | yt-dlp/yt-dlp | [🔴 Failure](https://github.com/SquaredMoe/yt-dlp/actions/runs/49183321176) | 2026-12-14 00:11 UTC |
 
 ## How it works
 
