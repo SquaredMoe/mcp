@@ -2,9 +2,9 @@
 
 > Automatically generated. **This report does not itself sync code.** Each fork's own GitHub Actions workflow performs synchronization.
 
-**Last check:** 2026-12-17 16:36 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
+**Last check:** 2026-12-18 01:29 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
 
-**Public forks:** **100** &nbsp; · &nbsp; **Healthy:** **50** &nbsp; · &nbsp; **Needs attention:** **50** &nbsp; · &nbsp; **Pending/other:** **0**
+**Public forks:** **101** &nbsp; · &nbsp; **Healthy:** **50** &nbsp; · &nbsp; **Needs attention:** **51** &nbsp; · &nbsp; **Pending/other:** **0**
 
 **New-fork discovery:** automatic &nbsp; · &nbsp; **New-fork installation:** Read-only controller (ChatGPT daily task also attempts onboarding)
 
@@ -15,6 +15,7 @@
 | [SquaredMoe/agency-agents](https://github.com/SquaredMoe/agency-agents) | msitarzewski/agency-agents | [✅ Healthy](https://github.com/SquaredMoe/agency-agents/actions/runs/50037976992) | 2026-12-17 11:04 UTC |
 | [SquaredMoe/Agent-Reach](https://github.com/SquaredMoe/Agent-Reach) | Panniantong/Agent-Reach | [✅ Healthy](https://github.com/SquaredMoe/Agent-Reach/actions/runs/50036275458) | 2026-12-17 10:54 UTC |
 | [SquaredMoe/ai-hedge-fund](https://github.com/SquaredMoe/ai-hedge-fund) | virattt/ai-hedge-fund | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/ai-hedge-fund/actions/workflows/sync-fork-upstream.yml) | — |
+| [SquaredMoe/AI-Trader](https://github.com/SquaredMoe/AI-Trader) | HKUDS/AI-Trader | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/AI-Trader/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/ai_quant_trade](https://github.com/SquaredMoe/ai_quant_trade) | charliedream1/ai_quant_trade | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/ai_quant_trade/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/angular](https://github.com/SquaredMoe/angular) | angular/angular | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/angular/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/arabic_jailbreak](https://github.com/SquaredMoe/arabic_jailbreak) | SecureDL/arabic_jailbreak | [✅ Healthy](https://github.com/SquaredMoe/arabic_jailbreak/actions/runs/50046624689) | 2026-12-17 11:53 UTC |
