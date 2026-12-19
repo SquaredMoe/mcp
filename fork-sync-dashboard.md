@@ -2,9 +2,9 @@
 
 > Automatically generated. **This report does not itself sync code.** Each fork's own GitHub Actions workflow performs synchronization.
 
-**Last check:** 2026-12-18 16:15 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
+**Last check:** 2026-12-19 01:18 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
 
-**Public forks:** **103** &nbsp; · &nbsp; **Healthy:** **49** &nbsp; · &nbsp; **Needs attention:** **54** &nbsp; · &nbsp; **Pending/other:** **0**
+**Public forks:** **106** &nbsp; · &nbsp; **Healthy:** **49** &nbsp; · &nbsp; **Needs attention:** **57** &nbsp; · &nbsp; **Pending/other:** **0**
 
 **New-fork discovery:** automatic &nbsp; · &nbsp; **New-fork installation:** Read-only controller (ChatGPT daily task also attempts onboarding)
 
@@ -12,6 +12,7 @@
 
 | Fork | Upstream | Sync status | Latest run |
 |---|---|---|---|
+| [SquaredMoe/101-percent-of-astra-6.3](https://github.com/SquaredMoe/101-percent-of-astra-6.3) | 51bodila/101-percent-of-astra-6.3 | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/101-percent-of-astra-6.3/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/agency-agents](https://github.com/SquaredMoe/agency-agents) | msitarzewski/agency-agents | [✅ Healthy](https://github.com/SquaredMoe/agency-agents/actions/runs/50277888372) | 2026-12-18 10:38 UTC |
 | [SquaredMoe/Agent-Reach](https://github.com/SquaredMoe/Agent-Reach) | Panniantong/Agent-Reach | [✅ Healthy](https://github.com/SquaredMoe/Agent-Reach/actions/runs/50276238341) | 2026-12-18 10:28 UTC |
 | [SquaredMoe/ai-hedge-fund](https://github.com/SquaredMoe/ai-hedge-fund) | virattt/ai-hedge-fund | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/ai-hedge-fund/actions/workflows/sync-fork-upstream.yml) | — |
@@ -50,6 +51,7 @@
 | [SquaredMoe/flutter](https://github.com/SquaredMoe/flutter) | flutter/flutter | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/flutter/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/freqtrade](https://github.com/SquaredMoe/freqtrade) | freqtrade/freqtrade | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/freqtrade/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/gpt-researcher](https://github.com/SquaredMoe/gpt-researcher) | assafelovic/gpt-researcher | [✅ Healthy](https://github.com/SquaredMoe/gpt-researcher/actions/runs/50285688106) | 2026-12-18 11:27 UTC |
+| [SquaredMoe/hexstrike-ai](https://github.com/SquaredMoe/hexstrike-ai) | 0x4m4/hexstrike-ai | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/hexstrike-ai/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/hummingbot](https://github.com/SquaredMoe/hummingbot) | hummingbot/hummingbot | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/hummingbot/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/hyperframes](https://github.com/SquaredMoe/hyperframes) | heygen-com/hyperframes | [🔴 Failure](https://github.com/SquaredMoe/hyperframes/actions/runs/43432450777) | 2026-11-13 13:17 UTC |
 | [SquaredMoe/img2threejs](https://github.com/SquaredMoe/img2threejs) | img2threejs/img2threejs | [🔴 Failure](https://github.com/SquaredMoe/img2threejs/actions/runs/50325844915) | 2026-12-18 15:23 UTC |
@@ -89,6 +91,7 @@
 | [SquaredMoe/robin](https://github.com/SquaredMoe/robin) | apurvsinghgautam/robin | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/robin/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/RSSHub](https://github.com/SquaredMoe/RSSHub) | DIYgod/RSSHub | [🟠 Stale](https://github.com/SquaredMoe/RSSHub/actions/runs/43726496071) | 2026-11-15 14:50 UTC |
 | [SquaredMoe/ruflo](https://github.com/SquaredMoe/ruflo) | ruvnet/ruflo | [🟠 Stale](https://github.com/SquaredMoe/ruflo/actions/runs/44546225016) | 2026-11-19 14:40 UTC |
+| [SquaredMoe/safe-anything](https://github.com/SquaredMoe/safe-anything) | erkamyaman/safe-anything | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/safe-anything/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/setup-ipsec-vpn](https://github.com/SquaredMoe/setup-ipsec-vpn) | hwdsl2/setup-ipsec-vpn | [✅ Healthy](https://github.com/SquaredMoe/setup-ipsec-vpn/actions/runs/50311441021) | 2026-12-18 14:05 UTC |
 | [SquaredMoe/sherlock](https://github.com/SquaredMoe/sherlock) | sherlock-project/sherlock | [✅ Healthy](https://github.com/SquaredMoe/sherlock/actions/runs/50312677999) | 2026-12-18 14:12 UTC |
 | [SquaredMoe/skills-for-fabric](https://github.com/SquaredMoe/skills-for-fabric) | microsoft/skills-for-fabric | [🔴 Failure](https://github.com/SquaredMoe/skills-for-fabric/actions/runs/50313737016) | 2026-12-18 14:18 UTC |
