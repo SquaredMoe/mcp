@@ -2,9 +2,9 @@
 
 > Automatically generated. **This report does not itself sync code.** Each fork's own GitHub Actions workflow performs synchronization.
 
-**Last check:** 2026-12-19 15:28 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
+**Last check:** 2026-12-20 00:58 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
 
-**Public forks:** **106** &nbsp; · &nbsp; **Healthy:** **49** &nbsp; · &nbsp; **Needs attention:** **57** &nbsp; · &nbsp; **Pending/other:** **0**
+**Public forks:** **107** &nbsp; · &nbsp; **Healthy:** **49** &nbsp; · &nbsp; **Needs attention:** **58** &nbsp; · &nbsp; **Pending/other:** **0**
 
 **New-fork discovery:** automatic &nbsp; · &nbsp; **New-fork installation:** Read-only controller (ChatGPT daily task also attempts onboarding)
 
@@ -57,6 +57,7 @@
 | [SquaredMoe/img2threejs](https://github.com/SquaredMoe/img2threejs) | img2threejs/img2threejs | [🔴 Failure](https://github.com/SquaredMoe/img2threejs/actions/runs/50500390732) | 2026-12-19 14:42 UTC |
 | [SquaredMoe/imgui](https://github.com/SquaredMoe/imgui) | ocornut/imgui | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/imgui/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/impeccable](https://github.com/SquaredMoe/impeccable) | pbakaus/impeccable | [🟠 Stale](https://github.com/SquaredMoe/impeccable/actions/runs/43432989963) | 2026-11-13 13:21 UTC |
+| [SquaredMoe/impossible-os](https://github.com/SquaredMoe/impossible-os) | rizonesoft/impossible-os | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/impossible-os/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/jesse](https://github.com/SquaredMoe/jesse) | jesse-ai/jesse | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/jesse/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/Lean](https://github.com/SquaredMoe/Lean) | QuantConnect/Lean | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/Lean/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/Lebanese-Villages-List](https://github.com/SquaredMoe/Lebanese-Villages-List) | EbrahimKaram/Lebanese-Villages-List | [✅ Healthy](https://github.com/SquaredMoe/Lebanese-Villages-List/actions/runs/50479068978) | 2026-12-19 10:59 UTC |
