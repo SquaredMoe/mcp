@@ -2,9 +2,9 @@
 
 > Automatically generated. **This report does not itself sync code.** Each fork's own GitHub Actions workflow performs synchronization.
 
-**Last check:** 2026-12-20 15:41 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
+**Last check:** 2026-12-21 01:16 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
 
-**Public forks:** **107** &nbsp; · &nbsp; **Healthy:** **49** &nbsp; · &nbsp; **Needs attention:** **58** &nbsp; · &nbsp; **Pending/other:** **0**
+**Public forks:** **108** &nbsp; · &nbsp; **Healthy:** **49** &nbsp; · &nbsp; **Needs attention:** **59** &nbsp; · &nbsp; **Pending/other:** **0**
 
 **New-fork discovery:** automatic &nbsp; · &nbsp; **New-fork installation:** Read-only controller (ChatGPT daily task also attempts onboarding)
 
@@ -78,6 +78,7 @@
 | [SquaredMoe/OpenCreator-content-creator](https://github.com/SquaredMoe/OpenCreator-content-creator) | krillinai/OpenCreator | [✅ Healthy](https://github.com/SquaredMoe/OpenCreator-content-creator/actions/runs/50627298602) | 2026-12-20 12:49 UTC |
 | [SquaredMoe/OpenJarvis](https://github.com/SquaredMoe/OpenJarvis) | open-jarvis/OpenJarvis | [🟠 Stale](https://github.com/SquaredMoe/OpenJarvis/actions/runs/47280550325) | 2026-12-04 06:20 UTC |
 | [SquaredMoe/OpenMontage](https://github.com/SquaredMoe/OpenMontage) | OpenMontageInc/OpenMontage | [✅ Healthy](https://github.com/SquaredMoe/OpenMontage/actions/runs/50627225617) | 2026-12-20 12:48 UTC |
+| [SquaredMoe/opentick](https://github.com/SquaredMoe/opentick) | RitOnchain/opentick | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/opentick/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/PicGo-image-creator](https://github.com/SquaredMoe/PicGo-image-creator) | Molunerfinn/PicGo | [✅ Healthy](https://github.com/SquaredMoe/PicGo-image-creator/actions/runs/50627698518) | 2026-12-20 12:53 UTC |
 | [SquaredMoe/postiz-app-social-media](https://github.com/SquaredMoe/postiz-app-social-media) | gitroomhq/postiz-app | [✅ Healthy](https://github.com/SquaredMoe/postiz-app-social-media/actions/runs/50629403230) | 2026-12-20 13:10 UTC |
 | [SquaredMoe/PowerToys](https://github.com/SquaredMoe/PowerToys) | microsoft/PowerToys | [🔴 Failure](https://github.com/SquaredMoe/PowerToys/actions/runs/50629730404) | 2026-12-20 13:13 UTC |
