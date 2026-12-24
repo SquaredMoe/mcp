@@ -2,9 +2,9 @@
 
 > Automatically generated. **This report does not itself sync code.** Each fork's own GitHub Actions workflow performs synchronization.
 
-**Last check:** 2026-12-23 17:19 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
+**Last check:** 2026-12-24 02:39 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
 
-**Public forks:** **108** &nbsp; · &nbsp; **Healthy:** **49** &nbsp; · &nbsp; **Needs attention:** **59** &nbsp; · &nbsp; **Pending/other:** **0**
+**Public forks:** **114** &nbsp; · &nbsp; **Healthy:** **49** &nbsp; · &nbsp; **Needs attention:** **65** &nbsp; · &nbsp; **Pending/other:** **0**
 
 **New-fork discovery:** automatic &nbsp; · &nbsp; **New-fork installation:** Read-only controller (ChatGPT daily task also attempts onboarding)
 
@@ -47,6 +47,7 @@
 | [SquaredMoe/fastapi](https://github.com/SquaredMoe/fastapi) | fastapi/fastapi | [🟠 Stale](https://github.com/SquaredMoe/fastapi/actions/runs/46472380928) | 2026-11-30 17:21 UTC |
 | [SquaredMoe/fb_reel_dl](https://github.com/SquaredMoe/fb_reel_dl) | nanofatdog/fb_reel_dl | [✅ Healthy](https://github.com/SquaredMoe/fb_reel_dl/actions/runs/51329884148) | 2026-12-23 12:15 UTC |
 | [SquaredMoe/FFmpeg](https://github.com/SquaredMoe/FFmpeg) | FFmpeg/FFmpeg | [✅ Healthy](https://github.com/SquaredMoe/FFmpeg/actions/runs/51329475064) | 2026-12-23 12:13 UTC |
+| [SquaredMoe/Fincept-Corporation](https://github.com/SquaredMoe/Fincept-Corporation) | tleechan/Fincept-Corporation | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/Fincept-Corporation/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/FinceptTerminal](https://github.com/SquaredMoe/FinceptTerminal) | Fincept-Corporation/FinceptTerminal | [✅ Healthy](https://github.com/SquaredMoe/FinceptTerminal/actions/runs/51330602751) | 2026-12-23 12:19 UTC |
 | [SquaredMoe/flutter](https://github.com/SquaredMoe/flutter) | flutter/flutter | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/flutter/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/freqtrade](https://github.com/SquaredMoe/freqtrade) | freqtrade/freqtrade | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/freqtrade/actions/workflows/sync-fork-upstream.yml) | — |
@@ -61,10 +62,13 @@
 | [SquaredMoe/jesse](https://github.com/SquaredMoe/jesse) | jesse-ai/jesse | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/jesse/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/Lean](https://github.com/SquaredMoe/Lean) | QuantConnect/Lean | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/Lean/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/Lebanese-Villages-List](https://github.com/SquaredMoe/Lebanese-Villages-List) | EbrahimKaram/Lebanese-Villages-List | [✅ Healthy](https://github.com/SquaredMoe/Lebanese-Villages-List/actions/runs/51334568030) | 2026-12-23 12:40 UTC |
+| [SquaredMoe/LibreChat](https://github.com/SquaredMoe/LibreChat) | LibreChat-AI/LibreChat | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/LibreChat/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/mcp](https://github.com/SquaredMoe/mcp) | BrowserMCP/mcp | [✅ Healthy](https://github.com/SquaredMoe/mcp/actions/runs/51334364229) | 2026-12-23 12:39 UTC |
 | [SquaredMoe/mimvox](https://github.com/SquaredMoe/mimvox) | tarpetos/mimvox | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/mimvox/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/mojs-web-design-animator](https://github.com/SquaredMoe/mojs-web-design-animator) | mojs/mojs | [✅ Healthy](https://github.com/SquaredMoe/mojs-web-design-animator/actions/runs/51334946565) | 2026-12-23 12:42 UTC |
+| [SquaredMoe/MoneyPrinterTurbo](https://github.com/SquaredMoe/MoneyPrinterTurbo) | harry0703/MoneyPrinterTurbo | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/MoneyPrinterTurbo/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/n8n_chatbot](https://github.com/SquaredMoe/n8n_chatbot) | n8n-io/n8n | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/n8n_chatbot/actions/workflows/sync-fork-upstream.yml) | — |
+| [SquaredMoe/nango](https://github.com/SquaredMoe/nango) | NangoHQ/nango | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/nango/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/nautilus_trader](https://github.com/SquaredMoe/nautilus_trader) | nautechsystems/nautilus_trader | [🟠 Stale](https://github.com/SquaredMoe/nautilus_trader/actions/runs/45861642002) | 2026-11-26 16:45 UTC |
 | [SquaredMoe/nofx](https://github.com/SquaredMoe/nofx) | NoFxAiOS/nofx | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/nofx/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/nuxt](https://github.com/SquaredMoe/nuxt) | nuxt/nuxt | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/nuxt/actions/workflows/sync-fork-upstream.yml) | — |
@@ -107,6 +111,7 @@
 | [SquaredMoe/system-prompts-and-models-of-ai-tools](https://github.com/SquaredMoe/system-prompts-and-models-of-ai-tools) | x1xhlol/system-prompts-and-models-of-ai-tools | [✅ Healthy](https://github.com/SquaredMoe/system-prompts-and-models-of-ai-tools/actions/runs/51372514817) | 2026-12-23 15:44 UTC |
 | [SquaredMoe/Telegram-Media-Downloader](https://github.com/SquaredMoe/Telegram-Media-Downloader) | Neet-Nestor/Telegram-Media-Downloader | [✅ Healthy](https://github.com/SquaredMoe/Telegram-Media-Downloader/actions/runs/51334481638) | 2026-12-23 12:40 UTC |
 | [SquaredMoe/trader-skill](https://github.com/SquaredMoe/trader-skill) | Jakeschincariol/trader-skill | [✅ Healthy](https://github.com/SquaredMoe/trader-skill/actions/runs/51373500389) | 2026-12-23 15:49 UTC |
+| [SquaredMoe/Trading-R1](https://github.com/SquaredMoe/Trading-R1) | TauricResearch/Trading-R1 | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/Trading-R1/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/TradingAgents](https://github.com/SquaredMoe/TradingAgents) | TauricResearch/TradingAgents | [🔴 Failure](https://github.com/SquaredMoe/TradingAgents/actions/runs/51373233922) | 2026-12-23 15:48 UTC |
 | [SquaredMoe/ui-ux-pro-max-skill](https://github.com/SquaredMoe/ui-ux-pro-max-skill) | nextlevelbuilder/ui-ux-pro-max-skill | [✅ Healthy](https://github.com/SquaredMoe/ui-ux-pro-max-skill/actions/runs/51374235731) | 2026-12-23 15:52 UTC |
 | [SquaredMoe/uikit-frontend](https://github.com/SquaredMoe/uikit-frontend) | uikit/uikit | [✅ Healthy](https://github.com/SquaredMoe/uikit-frontend/actions/runs/51375021160) | 2026-12-23 15:56 UTC |
@@ -115,6 +120,7 @@
 | [SquaredMoe/Vibe-Trading](https://github.com/SquaredMoe/Vibe-Trading) | HKUDS/Vibe-Trading | [🔴 Failure](https://github.com/SquaredMoe/Vibe-Trading/actions/runs/51374884885) | 2026-12-23 15:55 UTC |
 | [SquaredMoe/VoiceStudio](https://github.com/SquaredMoe/VoiceStudio) | debpalash/VoiceStudio | [🟠 Stale](https://github.com/SquaredMoe/VoiceStudio/actions/runs/43465346825) | 2026-11-13 16:42 UTC |
 | [SquaredMoe/vork](https://github.com/SquaredMoe/vork) | voyager-so/vork | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/vork/actions/workflows/sync-fork-upstream.yml) | — |
+| [SquaredMoe/VoxCPM](https://github.com/SquaredMoe/VoxCPM) | OpenBMB/VoxCPM | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/VoxCPM/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/wger](https://github.com/SquaredMoe/wger) | wger-project/wger | [✅ Healthy](https://github.com/SquaredMoe/wger/actions/runs/51386577510) | 2026-12-23 16:50 UTC |
 | [SquaredMoe/whisper](https://github.com/SquaredMoe/whisper) | openai/whisper | [✅ Healthy](https://github.com/SquaredMoe/whisper/actions/runs/51334497683) | 2026-12-23 12:40 UTC |
 | [SquaredMoe/whisper.cpp](https://github.com/SquaredMoe/whisper.cpp) | ggml-org/whisper.cpp | [🟠 Stale](https://github.com/SquaredMoe/whisper.cpp/actions/runs/46472419164) | 2026-11-30 17:21 UTC |
