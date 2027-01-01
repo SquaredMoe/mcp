@@ -2,9 +2,9 @@
 
 > Automatically generated. **This report does not itself sync code.** Each fork's own GitHub Actions workflow performs synchronization.
 
-**Last check:** 2026-12-31 17:54 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
+**Last check:** 2027-01-01 02:44 UTC  |  **Owner:** [SquaredMoe](https://github.com/SquaredMoe)
 
-**Public forks:** **119** &nbsp; · &nbsp; **Healthy:** **45** &nbsp; · &nbsp; **Needs attention:** **74** &nbsp; · &nbsp; **Pending/other:** **0**
+**Public forks:** **120** &nbsp; · &nbsp; **Healthy:** **45** &nbsp; · &nbsp; **Needs attention:** **75** &nbsp; · &nbsp; **Pending/other:** **0**
 
 **New-fork discovery:** automatic &nbsp; · &nbsp; **New-fork installation:** Read-only controller (ChatGPT daily task also attempts onboarding)
 
@@ -93,6 +93,7 @@
 | [SquaredMoe/qlib](https://github.com/SquaredMoe/qlib) | microsoft/qlib | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/qlib/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/quantstats](https://github.com/SquaredMoe/quantstats) | ranaroussi/quantstats | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/quantstats/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/Qwen3-VL](https://github.com/SquaredMoe/Qwen3-VL) | QwenLM/Qwen3-VL | [✅ Healthy](https://github.com/SquaredMoe/Qwen3-VL/actions/runs/52973084878) | 2026-12-31 13:27 UTC |
+| [SquaredMoe/raea](https://github.com/SquaredMoe/raea) | shinyobjectz/raea | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/raea/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/rea](https://github.com/SquaredMoe/rea) | morluto/rea | [🟠 Stale](https://github.com/SquaredMoe/rea/actions/runs/43452798695) | 2026-11-13 15:27 UTC |
 | [SquaredMoe/react-native](https://github.com/SquaredMoe/react-native) | react/react-native | [🟠 Needs setup — Set CROSS_REPO_PAT to enroll automatically](https://github.com/SquaredMoe/react-native/actions/workflows/sync-fork-upstream.yml) | — |
 | [SquaredMoe/remotion](https://github.com/SquaredMoe/remotion) | remotion-dev/remotion | [🔴 Failure](https://github.com/SquaredMoe/remotion/actions/runs/52973084353) | 2026-12-31 13:27 UTC |
